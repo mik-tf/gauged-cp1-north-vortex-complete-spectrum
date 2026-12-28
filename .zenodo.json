@@ -1,0 +1,33 @@
+{
+  "title": "Complete All-Channel Linear Spectrum and Certified Internal-Mode Gap for the Charge-1 Gauged CP^1 North Vortex",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/gauged-cp1-north-vortex-complete-spectrum",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>We give a complete all-channel (k in Z) linear spectral classification and computer-assisted eigenvalue enclosure for the charge-1 north vortex of the gauged CP^1 model at coupling tau = 1/2. Using a purely analytic Bogomolny factorization on the partner operator (4.14), a completing-the-square inequality for nonzero scalar sectors |k| &gt;= 1, and a codimension-1 subspace bound at R = 11/5 for scalar k = 0, we prove that the discrete spectrum below and including the continuum threshold 3/4 consists of exactly one simple bound state on the k = 0 scalar channel, while constructing the certified counterexample V_t(-1)(2.4) &lt; 3/4 showing why naive pointwise potential positivity fails on (4.14). A zero-libm strict-C99 MXCSR certifier encloses (A*, q*) via 2D interval Krawczyk contraction at R_match = 2.0 and proves lambda^2 in (0.6711, 0.6712) with gap 3/4 - lambda^2 &gt; 0.0788 and Riccati concavity tail exclusion at threshold 3/4, backed by 60-digit mpmath cross-checks, 7/7 sabotage controls, aliasing/Picard regression tests, and a zero-sorry Lean 4.36.0 formalization (44 selected declarations audited).</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "gauged CP1 model",
+    "self-dual vortex",
+    "shape mode",
+    "spectral gap",
+    "Bogomolny factorization",
+    "Sturm oscillation",
+    "interval arithmetic",
+    "Lean 4"
+  ],
+  "language": "eng"
+}

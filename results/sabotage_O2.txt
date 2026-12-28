@@ -1,0 +1,9 @@
+=== PAIRED CONTROL + TARGETED SABOTAGE SUITE (7 TESTS) ===
+  Test 1 (Origin majorant Rd=0.15 < r0=0.2   ): CTRL=PASS SAB=REJECTED mask=0111111 (OK)
+  Test 2 (Tail contraction kappa(12) += 1.0  ): CTRL=PASS SAB=REJECTED mask=1011111 (OK)
+  Test 3 (Krawczyk box off root (A+1e-3)     ): CTRL=PASS SAB=REJECTED mask=1101111 (OK)
+  Test 4 (Counterexample tested at r = 0.5   ): CTRL=PASS SAB=REJECTED mask=1110111 (OK)
+  Test 5 (Sturm E_lo = 0.672 (> lambda^2)    ): CTRL=PASS SAB=REJECTED mask=1111011 (OK)
+  Test 6 (Sturm E_hi = 0.670 (< lambda^2)    ): CTRL=PASS SAB=REJECTED mask=1111101 (OK)
+  Test 7 (Riccati tail margin -= 1.0 (E=3/4) ): CTRL=PASS SAB=REJECTED mask=1111110 (OK)
+SABOTAGE SUMMARY: 7/7 PAIRED TESTS PASSED

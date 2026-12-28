@@ -1,0 +1,4 @@
+LEAN_TOOLCHAIN: leanprover/lean4:v4.36.0
+LAKE_BUILD: PASS (0 sorry, 0 native_decide, 0 axiom declarations)
+LEANCHECKER_EXIT: 0 (lake env leanchecker GaugedCp1Spectrum)
+AXIOMS_CHECK: 44/44 selected declarations depend ONLY on {propext, Classical.choice, Quot.sound}

@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this software or the accompanying research paper, please cite it as below."
+title: "Gauged CP^1 Charge-1 North Vortex at tau = 1/2: Complete All-Channel Spectrum and Certified Gap Certifier"
+type: software
+authors:
+  - family-names: Perreault
+    given-names: Michaël
+    orcid: "https://orcid.org/0009-0003-0017-7658"
+    affiliation: Independent researcher
+date-released: 2026-12-28
+version: "1.0"
+license: MIT
+repository-code: "https://github.com/mik-tf/gauged-cp1-north-vortex-complete-spectrum"
+keywords:
+  - gauged CP1 model
+  - self-dual vortex
+  - shape mode
+  - spectral gap
+  - Bogomolny factorization
+  - Sturm oscillation
+  - interval arithmetic
+  - Lean 4
+preferred-citation:
+  type: article
+  title: "Complete All-Channel Linear Spectrum and Certified Internal-Mode Gap for the Charge-1 Gauged CP^1 North Vortex"
+  authors:
+    - family-names: Perreault
+      given-names: Michaël
+      orcid: "https://orcid.org/0009-0003-0017-7658"
+      affiliation: Independent researcher
+  year: 2026
+  version: "1.0"

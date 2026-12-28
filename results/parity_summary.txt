@@ -1,0 +1,4 @@
+FMA=0 hwsqrt=0 x87=0 libm_elf=0 (all 3), libm_ldd=0 bad_math_sym=0 (cert_O0, cert_O2)
+PARITY_OK: -O0 == -O2 == UBSan+ASan byte-identical (--cert), SHA-256 b634d7b3727f0d43bfe12042266cb92171559469d75537e72a15b075fa51866d
+PARITY_OK: -O0 == -O2 == UBSan+ASan byte-identical (--sabotage, 7/7 paired tests), SHA-256 2b95214e2f75f535101f549d06aefb8571edb4195379d49deb3e35202ef1a859
+REGRESSION_OK: aliasing rejected (3/3) and Picard exhaustion rejected (1/1) across -O0/-O2/UBSan+ASan

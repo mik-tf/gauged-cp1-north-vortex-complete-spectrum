@@ -1,0 +1,6 @@
+name = "gauged_cp1_spectrum"
+version = "0.1.0"
+defaultTargets = ["GaugedCp1Spectrum"]
+
+[[lean_lib]]
+name = "GaugedCp1Spectrum"
