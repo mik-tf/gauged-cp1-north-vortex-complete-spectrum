@@ -27,7 +27,7 @@ header_title: "Gauged CP1 north vortex complete spectrum"
 
 **MSC 2020.** 35Q51 (primary); 35P15, 58E15, 65G40, 81T13 (secondary).
 
-*Version 1.0, 2026-12-28. This text is licensed under CC BY 4.0.*
+*Version 1.0.1, 2026-12-28. DOI: [10.5281/zenodo.25730387](https://doi.org/10.5281/zenodo.25730387). This text is licensed under CC BY 4.0.*
 
 # A breathing vortex and a missing guarantee {#sec.vortex}
 

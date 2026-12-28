@@ -2,7 +2,9 @@
 
 Michaël Perreault, ORCID [0009-0003-0017-7658](https://orcid.org/0009-0003-0017-7658), Independent researcher.
 
-Version 1.0, 2026-12-28. (DOI to be added)
+Version 1.0.1, 2026-12-28. (DOI: [10.5281/zenodo.25730387](https://doi.org/10.5281/zenodo.25730387))
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25730387.svg)](https://doi.org/10.5281/zenodo.25730387)
 
 This repository contains the manuscript, plain-language companion introduction, Okabe-Ito publication figures, standalone zero-`libm` strict-C99 MXCSR interval certifier, 60-digit `mpmath` cross-check, and standalone Lean 4.36.0 formalization proving the complete all-channel (`k in Z`) linear spectral classification and certified internal-mode gap `3/4 - lambda^2 > 0.0788` for the charge-1 north vortex of the gauged `CP^1` model at `tau = 1/2`.
 
@@ -44,7 +46,7 @@ make check-sums     # verify SHA-256 checksums in results/SHA256SUMS
 
 ## Cite as
 
-Michaël Perreault, *Complete All-Channel Linear Spectrum and Certified Internal-Mode Gap for the Charge-1 Gauged CP^1 North Vortex*, research paper, version 1.0, 2026. See `CITATION.cff`.
+Michaël Perreault, *Complete All-Channel Linear Spectrum and Certified Internal-Mode Gap for the Charge-1 Gauged CP^1 North Vortex*, research paper, version 1.0.1, 2026. See `CITATION.cff`.
 
 ## Licenses
 
